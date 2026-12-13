@@ -18,3 +18,10 @@ MiChat is a fully responsive real-time chat application built with **Next.js**, 
 - **Authentication**: [Clerk](https://clerk.dev/)
 - **UI Components**: [shadcn/ui](https://ui.shadcn.com/)
 - **Styling**: Tailwind CSS
+
+## Architecture
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/stack-dark.png">
+  <img alt="Architecture of MiChat: the Next.js app runs on Cloudflare Workers and syncs chats with Convex over a websocket. Clerk handles sign-in, issues the JWT that Convex checks, and sends user webhooks to Convex. LiveKit carries calls with room tokens from the app, and UploadThing stores files." src="docs/stack.png">
+</picture>
